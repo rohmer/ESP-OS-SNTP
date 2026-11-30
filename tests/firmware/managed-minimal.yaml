@@ -1,0 +1,9 @@
+espos: {name: sntp-managed-minimal, profile: minimal}
+wifi: {enabled: true}
+libraries: {sntp: true}
+sntp:
+  enabled: true
+  server: pool.ntp.org
+  sync_on_startup: true
+  daily_sync: true
+  timeout_ms: 15000
